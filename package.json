@@ -1,0 +1,22 @@
+{
+  "name": "projet-graphe",
+  "version": "1.0.0",
+  "description": "Projet de graphe orienté pondéré pour gestion de livraisons par drones",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/index.js"
+  },
+  "keywords": [
+    "typescript",
+    "graphe",
+    "drones",
+    "IUT-Metz"
+  ],
+  "author": "GIORDANI Enzo",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.1.6",
+    "@types/node": "^20.0.0"
+  }
+}
